@@ -2,7 +2,7 @@
 
 > A dark theme for [Gitroll](https://gitroll.io) profile cards.
 
-![Screenshot](./example-screenshot-gitroll-profile-card-dracula.png)
+![Screenshot](./screenshot.png)
 
 ## About Gitroll
 
